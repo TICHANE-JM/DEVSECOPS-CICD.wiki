@@ -1,6 +1,3 @@
-
-**# INTRODUCTION**
-
 Vous êtes sur le point de passer quelques heures de votre vie à lire des choses concernant Git. Prenons donc une minute pour expliquer ce que j'ai en magasin pour vous. Voici un résumé rapide des dix chapitres et des trois annexes de ces pagesde mon dépôt GitHub.
 
 Dans le **chapitre 1**, nous allons parler des systèmes de contrôle de version (VCS) et des bases de Git ‑ pas de détails techniques, juste ce qu’est Git, pourquoi il est apparu dans un monde déjà peuplé en VCS, ce qui le différencie et pourquoi tant de personnes l’utilisent. Puis, nous expliquerons comment le télécharger et le paramétrer lors de la première utilisation si vous ne l’avez pas déjà fait.
