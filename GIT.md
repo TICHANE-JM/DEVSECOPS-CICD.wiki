@@ -25,3 +25,8 @@ Le **chapitre 10** plonge dans les profondeurs troubles mais formidables des rou
 
 Dans l'**annexe A**, nous détaillons quelques exemples d’utilisation de Git dans des environnements spécifiques. Nous couvrons des interfaces utilisateurs graphiques et des environnements de programmation intégrés dans lesquels vous souhaiteriez pouvoir utiliser Git. Si vous êtes intéressés par une vue d’ensemble de l’utilisation de Git dans votre shell, dans Visual Studio ou Eclipse, venez jeter un oeil.
 
+Dans l'**annexe B**, nous explorons la création de scripts et d’extensions de Git grâce à des outils tels que libgit2 et JGit. Si vous êtes intéressés par l’écriture d’outils rapides et complexes qui nécessitent des accès bas niveau dans Git, c’est ici que vous trouverez un panorama des options disponibles.
+
+Enfin, dans l'**annexe C**, nous faisons une revue de toutes les commandes principales de Git et pointons les endroits où elles sont abordées dans le livre et ce qu’elles permettent de faire. Si vous voulez savoir où nous avons utilisé une commande Git spécifique dans le livre, c’est ici qu’il faut chercher.
+
+Maintenant, il est temps de commencer.
